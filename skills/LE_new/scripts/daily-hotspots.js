@@ -420,6 +420,7 @@ function formatItemWithAdvice(item, config) {
   const interaction = INTERACTION_TEMPLATES[config.name] || '你怎么看？评论区聊聊👇';
   
   let text = `- **${title.slice(0, 50)}**${data}\n`;
+  text += `  🔗 来源：${item.url}\n`;
   text += `  ${timingTip}\n`;
   text += `  ✅ 适合：${config.suitable?.join(' / ') || '口播类 / 情感共鸣'}\n`;
   text += `  📍 平台：${config.platforms?.join(' / ') || '抖音 / B站'}\n`;
